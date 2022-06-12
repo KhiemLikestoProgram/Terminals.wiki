@@ -1,1 +1,1 @@
-**Note**: very cringe content the further up you go, remember that. (expressionly everyone does cringe things)
+**Note**: The further up you go, the more cringier it gets. Remember that. (expressionally everyone does cringe things)
